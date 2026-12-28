@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="vase_512" src="https://github.com/user-attachments/assets/ac0092e2-cfc1-4bd4-8b75-c28670d6be84" />存在的问题以及学到的一些东西
+存在的问题以及学到的一些东西
 1、中文prompt不如英文prompt
 2、多种controlnet条件下comtrolimg和scale的传递和定义
 3、多并发环境下，存在list列表重复问题
