@@ -1,3 +1,4 @@
+存在的问题以及学到的一些东西
 1、中文prompt不如英文prompt
 2、多种controlnet条件下comtrolimg和scale的传递和定义
 3、多并发环境下，存在list列表重复问题
