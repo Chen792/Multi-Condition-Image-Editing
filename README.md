@@ -1,33 +1,28 @@
-存在的问题以及学到的一些东西
-1、中文prompt不如英文prompt
-2、多种controlnet条件下comtrolimg和scale的传递和定义
-3、多并发环境下，存在list列表重复问题
-4、做好规划，至少要有纸质的，防止前面写着写着，后面就忘了前期这么设计的想法
-5、各种各样的raise Error
+## 运行环境与性能说明
 
-1、可变对象作为默认参数时，不会在每次调用函数时重新创建。
-def test(mode=[]):
-    mode.append('Canny')
-    print(mode)
+本项目支持在消费级 GPU 上运行，采用 FP16 半精度推理与 Model CPU Offload 策略，在保留完整模型功能的同时降低 GPU 显存占用。
 
-test()
-test()
-test()
+### 测试环境
 
-['Canny']
-['Canny', 'Canny']
-['Canny', 'Canny', 'Canny']
+- GPU：NVIDIA GeForce RTX 3060 Laptop（6GB VRAM）
+- RAM：16GB
+- 操作系统：Windows
+- 生成分辨率：512 × 512
+- 推理步数：30 Steps
+- CFG Scale：7.5
 
-结果展示：
-一、通过SAM2.1分割和inpainting重新画花瓶的花
+### 推理性能
 
-原图：
+| 生成模式 | 首次推理耗时 | 后续推理耗时 |
+| :---: | :---: | :---: |
+| Text-to-Image | ~33s | ~14s |
+| Image Inpainting | ~75s | ~9s |
 
-<img width="512" height="512" alt="vase_512" src="https://github.com/user-attachments/assets/2e77904d-14c2-4eae-97cb-51bcdd11d51e" />
+### 注意事项
 
-修后图：
+- 系统在启动时预加载所有模型，以避免功能切换时重复读取模型权重。
+- 首次推理涉及 CUDA 算子初始化、模型预热以及 CPU/GPU 权重调度，因此耗时相对较长，后续推理速度通常会明显提升。
+- 实际推理速度受 GPU 性能、可用显存、系统内存及控制条件数量影响。
+- 在资源有限的设备上，建议关闭其他高内存、高显存占用的程序，以保证推理稳定性。
 
-<img width="512" height="512" alt="vase_inpainting_with_diff_refer_blue_vase" src="https://github.com/user-attachments/assets/89626c0c-492a-4100-a98c-0cfb719f0bfb" />
-<img width="512" height="512" alt="vase_inpainting_with_diff_refer_gold_vase" src="https://github.com/user-attachments/assets/2985e68e-216c-42fd-be69-86ca6a50339c" />
-<img width="512" height="512" alt="vase_inpainting_with_diff_refer_red_vase" src="https://github.com/user-attachments/assets/b586b186-bfc4-41e8-b032-74b39b9a7f4f" />
-<img width="512" height="512" alt="vase_inpainting_with_diff_refer_white_vase" src="https://github.com/user-attachments/assets/87cda6c9-8ade-4b89-a77b-0dafd4d07b6c" />
+以上耗时为本地设备的实测参考值，不代表固定性能。
