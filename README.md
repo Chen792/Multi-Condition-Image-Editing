@@ -31,8 +31,35 @@
 
 ### 文生图
 
+| prompt | negative prompt | 生成图 |
+| An elegant white porcelain vase with delicate floral patterns, sitting on a wooden table, soft natural lighting, realistic photography, highly detailed | blurry, low quality, distorted shape, broken vase, messy patterns, watermark, text | <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/8f39be9d-bcf3-474c-a70d-dee6ed491117" />
+|
+
 ### 图生图
+
+整体风格变为奇幻史诗风格
+
+|原图|prompt|生成图|
+|:---:|:---:|:---:|
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b43787a5-58de-4dbd-bbf5-add56f04e165" />
+|A celestial knight riding a magnificent mythical white horse through a colorful cosmic nebula, glowing stars, magical golden armor, epic fantasy art, dramatic lighting
+|<img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/035a4201-ff6e-4287-aa30-c8a2e2058a25" />
+|
+
 
 #### SAM2.1分割编辑区域+inpainting修改
 
+将白马变成机械战马
+
+|原图|分割图|prompt|生成图|
+|:---:|:---:|:---:|:---:|
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b43787a5-58de-4dbd-bbf5-add56f04e165" />
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/caec3fcf-5574-4d92-bc04-c7179add9ede" />
+|A futuristic robotic horse with silver metallic armor, intricate mechanical joints, glowing blue neon lights, cyberpunk design, realistic metal texture, cinematic lighting
+|<img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/aa3f4801-38c2-43ba-a8a8-dc0c1a73e68e" />|
+
 #### ControlNet 提供参考
+
+|原图|参考图|分割图|prompt|生成图|
+|:---:|:---:|:---:|:---:|:---:|
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b58e1311-d54d-4ce1-8f9c-2052358445e3" />|<img width="512" height="512" alt="astronaut_openpose_waving" src="https://github.com/user-attachments/assets/ae6e77f2-b8da-4e78-b4c4-2205c82fb086" /> | <img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/38b1eda6-1d2e-4999-9710-dd571b3cddbf" /> | An astronaut riding a white horse in outer space, raising one arm and waving, holding the reins with the other hand, detailed white spacesuit, starry universe, realistic photography | <img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/23fd9b09-a89b-4461-bcb2-9afa87bd93b4" />
