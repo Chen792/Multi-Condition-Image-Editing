@@ -32,8 +32,8 @@
 ### 文生图
 
 | prompt | negative prompt | 生成图 |
-| An elegant white porcelain vase with delicate floral patterns, sitting on a wooden table, soft natural lighting, realistic photography, highly detailed | blurry, low quality, distorted shape, broken vase, messy patterns, watermark, text | <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/8f39be9d-bcf3-474c-a70d-dee6ed491117" />
-|
+|:---:|:---:|:---:|
+| An elegant white porcelain vase with delicate floral patterns, sitting on a wooden table, soft natural lighting, realistic photography, highly detailed | blurry, low quality, distorted shape, broken vase, messy patterns, watermark, text | <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/8f39be9d-bcf3-474c-a70d-dee6ed491117" />|
 
 ### 图生图
 
@@ -41,10 +41,7 @@
 
 |原图|prompt|生成图|
 |:---:|:---:|:---:|
-|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b43787a5-58de-4dbd-bbf5-add56f04e165" />
-|A celestial knight riding a magnificent mythical white horse through a colorful cosmic nebula, glowing stars, magical golden armor, epic fantasy art, dramatic lighting
-|<img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/035a4201-ff6e-4287-aa30-c8a2e2058a25" />
-|
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b43787a5-58de-4dbd-bbf5-add56f04e165" />|A celestial knight riding a magnificent mythical white horse through a colorful cosmic nebula, glowing stars, magical golden armor, epic fantasy art, dramatic lighting|<img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/035a4201-ff6e-4287-aa30-c8a2e2058a25" />|
 
 
 #### SAM2.1分割编辑区域+inpainting修改
@@ -53,10 +50,7 @@
 
 |原图|分割图|prompt|生成图|
 |:---:|:---:|:---:|:---:|
-|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b43787a5-58de-4dbd-bbf5-add56f04e165" />
-|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/caec3fcf-5574-4d92-bc04-c7179add9ede" />
-|A futuristic robotic horse with silver metallic armor, intricate mechanical joints, glowing blue neon lights, cyberpunk design, realistic metal texture, cinematic lighting
-|<img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/aa3f4801-38c2-43ba-a8a8-dc0c1a73e68e" />|
+|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/b43787a5-58de-4dbd-bbf5-add56f04e165" />|<img width="443" height="437" alt="image" src="https://github.com/user-attachments/assets/caec3fcf-5574-4d92-bc04-c7179add9ede" />|A futuristic robotic horse with silver metallic armor, intricate mechanical joints, glowing blue neon lights, cyberpunk design, realistic metal texture, cinematic lighting|<img width="512" height="504" alt="image" src="https://github.com/user-attachments/assets/aa3f4801-38c2-43ba-a8a8-dc0c1a73e68e" />|
 
 #### ControlNet 提供参考
 
